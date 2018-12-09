@@ -1,6 +1,6 @@
-Welcome to the home-assistant-synology wiki!
+* Welcome to the home-assistant-synology wiki!
 
-
+** test
 ***
 #+BEGIN_QUOTE
 test
