@@ -13,9 +13,11 @@ Go to **Control Panel > User > Advanced** and **Enable User Home Service**
 ### 1.2 - Enable SSH
 SSH is used to access the NAS from a PC.
 
+**Warning**, enabling SSH makes you vulnerable.
+
 Go to **Control Panel >> Terminal & SNMP** and check **Enable SSH Service**
 
-<img src="https://github.com/imbaimbaimba/home-assistant-synology/blob/master/ssh.png" width="800">
+<img src="https://github.com/imbaimbaimba/home-assistant-synology/blob/master/enablessh.png" width="800">
 
 
 
