@@ -1,0 +1,9 @@
+Welcome to the home-assistant-synology wiki!
+
+
+***
+#+BEGIN_QUOTE
+test
+#+END_QUOTE
+
+=test test 🎧 test=
